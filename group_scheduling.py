@@ -3,7 +3,7 @@
 
 # # CHE120 Assignment 4: Finding a Meeting Time for Your Game Project
 # **Name:** Moiz Mansuri  
-# **Student ID:** 21248176
+# **Student ID:** ********
 
 # ## Problem Overview and Meeting Rules
 # This notebook determines valid one-hour meeting windows for a student game-project group based on each member's busy intervals.
